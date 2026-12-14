@@ -1,0 +1,711 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>El barril y el surtidor: España, 2000-2026</title>
+<style>
+:root{color-scheme:light;--ink:#14171a;--mut:#6c7176;--grid:#e6e8ea;--b:#0f5c86;--g:#b31b28;--e:#c07d18}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);forced-color-adjust:none;
+ -webkit-print-color-adjust:exact;print-color-adjust:exact;
+ font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+ font-variant-numeric:tabular-nums}
+figure{margin:0} figure svg{width:100%;height:auto;display:block}
+.key{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center;font-size:.8rem;
+ color:var(--mut);margin:4px 0 14px}
+.key .k{display:inline-flex;align-items:center;white-space:nowrap}
+.key i,.key span.sw{width:10px;height:10px;border-radius:2px;display:inline-block;
+ margin-right:5px;flex:0 0 auto}
+.key span.pg-dash{height:0;width:14px;border-radius:0;background:none !important;
+ border-top:2px dashed currentColor;display:inline-block;margin-right:5px;flex:0 0 auto}
+
+body{padding:28px 18px 56px}
+.wrap{max-width:760px;margin:0 auto}
+h1{font-size:2rem;line-height:1.15;font-weight:650;letter-spacing:-.022em;margin:0 0 10px}
+.deck{font-size:1.02rem;color:var(--mut);margin:0 0 34px;max-width:62ch}
+h2{font-size:1.18rem;font-weight:650;letter-spacing:-.012em;margin:44px 0 12px}
+p{margin:0 0 14px;max-width:68ch}
+.leads{display:grid;gap:18px;margin:0 0 38px}
+@media(min-width:640px){.leads{grid-template-columns:repeat(3,1fr)}}
+.lead{border-top:2px solid var(--ink);padding-top:12px}
+.lead b{display:block;font-size:1.6rem;font-weight:650;line-height:1.1;margin-bottom:6px;
+ letter-spacing:-.02em}
+.lead p{margin:0;font-size:.9rem;color:var(--mut)}
+.chart{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 -18px 6px;padding:0 18px}
+.chart svg{width:100%;min-width:640px;height:auto;display:block}
+.hint{font-size:.78rem;color:var(--mut);margin:0 0 26px} .metodo{font-size:.78rem;color:var(--mut);margin:4px 0 16px} .hint-papel{display:none}
+ul.ev{list-style:none;padding:0;margin:0 0 8px;font-size:.87rem;color:var(--mut)}
+/* sangria francesa en vez de flex: asi la fila sigue siendo un bloque normal y el
+   break-inside:avoid de impresion funciona, de modo que ninguna entrada se parte de pagina */
+ul.ev li{padding:6px 0 6px 11.8em;text-indent:-11.8em;border-bottom:1px solid var(--grid)}
+ul.ev span{display:inline-block;width:11.8em;text-indent:0;vertical-align:top;
+ padding-right:10px;color:var(--ink);font-weight:600}
+ul.ev li>div{display:inline}
+ul.ev em{font-style:normal}
+@media(max-width:460px){ul.ev li{padding-left:0;text-indent:0}
+ ul.ev span{display:block;width:auto}}
+.pull{border-left:3px solid var(--g);padding:2px 0 2px 14px;margin:22px 0;font-size:1.02rem}
+.note{background:#f7f8f9;border-radius:4px;padding:14px 16px;font-size:.88rem;color:var(--mut);
+ margin:20px 0} .note b{color:var(--ink)}
+.note ul{margin:8px 0 0;padding-left:18px} .note li{margin-bottom:6px}
+.blk{break-inside:avoid}
+@page{size:A4;margin:15mm 14mm 14mm}
+@media print{
+ body{padding:0;font-size:9.8pt;line-height:1.5} p{margin-bottom:9px}
+ .wrap{max-width:none} h1{font-size:22pt} .deck{font-size:10.5pt}
+ .chart{overflow:visible;margin:0;padding:0} .chart svg{min-width:0}
+ .hint-pantalla{display:none} .hint-papel{display:inline} .hint{margin:2px 0 0}
+ h2{break-after:avoid;font-size:12.5pt;margin:16px 0 8px}
+ figure,.leads,.pull,.key,.blk{break-inside:avoid} .note{break-inside:avoid} ul.ev,ul.ev li{break-inside:avoid}
+ .leads{display:flex;gap:16px} .lead{flex:1;break-inside:avoid} .lead b{font-size:14pt}
+ p{orphans:3;widows:3} footer{break-inside:avoid;margin-top:14px !important;padding-top:8px !important;font-size:.72rem !important;line-height:1.4}
+}
+footer .aviso{margin:8px 0 0;max-width:none} footer .pie-titulo{font-weight:600;color:var(--ink);margin:0 0 4px}
+footer{margin-top:44px;padding-top:16px;border-top:1px solid var(--grid);font-size:.78rem;
+ color:var(--mut)}
+</style><style>@media print{nav{display:none}}</style></head><body><nav style="max-width:760px;margin:0 auto;padding:14px 20px 0;font-size:.85rem;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif"><a href="./" style="color:#5f656b">← Portada</a> &nbsp;·&nbsp; <a href="dashboard.html" style="color:#5f656b">Dashboard</a></nav><div class="wrap">
+
+<h1>El barril y el surtidor</h1>
+<p class="deck">Qué relación real hay entre el precio del Brent y lo que cuesta llenar el depósito en
+España. Veintisiete años de datos oficiales, de enero de 2000 a noviembre de 2026.</p>
+
+<div class="leads">
+  <div class="lead"><b>El barril manda, pero no gobierna</b>
+    <p>Cada 10 dólares de variación del Brent mueven en dos meses entre 5,9 y
+    7,5 céntimos el litro (precio sin impuestos más IVA). El crudo explica el ritmo del precio, no su nivel.</p></div>
+  <div class="lead"><b>Tres veces menos volátil</b>
+    <p>La variación mensual del Brent tiene una desviación típica del 11&#160;%; la de la
+    gasolina, del 3&#160;%. Los impuestos fijos amortiguan el golpe en las dos direcciones.</p></div>
+  <div class="lead"><b>El barril lleva veinte años plano; el litro, no</b>
+    <p>Desde 2005 la tendencia del Brent es horizontal y la de la gasolina sube un 59&#160;%.</p></div>
+</div>
+
+<div class="chart"><svg viewBox="0 0 720 596" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Brent y gasolina 95 en España entre 2000 y 2026, con eventos globales, medidas fiscales y tendencias lineales">
+<rect x="44.0" y="168" width="115.4" height="331.0" fill="#f2f4f5"/>
+<rect x="566.4" y="168" width="15.7" height="331.0" fill="#c07d18" opacity="0.13"/>
+<rect x="658.3" y="168" width="15.7" height="331.0" fill="#c07d18" opacity="0.13"/>
+<line x1="44" y1="499.0" x2="674" y2="499.0" stroke="#e6e8ea" stroke-width="1"/>
+<text x="36" y="503.0" text-anchor="end" fill="#0f5c86" font-size="11.5">0</text>
+<text x="682" y="503.0" fill="#b31b28" font-size="11.5">0,0</text>
+<line x1="44" y1="443.8" x2="674" y2="443.8" stroke="#e6e8ea" stroke-width="1"/>
+<text x="36" y="447.8" text-anchor="end" fill="#0f5c86" font-size="11.5">25</text>
+<text x="682" y="447.8" fill="#b31b28" font-size="11.5">0,5</text>
+<line x1="44" y1="388.7" x2="674" y2="388.7" stroke="#e6e8ea" stroke-width="1"/>
+<text x="36" y="392.7" text-anchor="end" fill="#0f5c86" font-size="11.5">50</text>
+<text x="682" y="392.7" fill="#b31b28" font-size="11.5">1,0</text>
+<line x1="44" y1="333.5" x2="674" y2="333.5" stroke="#e6e8ea" stroke-width="1"/>
+<text x="36" y="337.5" text-anchor="end" fill="#0f5c86" font-size="11.5">75</text>
+<text x="682" y="337.5" fill="#b31b28" font-size="11.5">1,5</text>
+<line x1="44" y1="278.3" x2="674" y2="278.3" stroke="#e6e8ea" stroke-width="1"/>
+<text x="36" y="282.3" text-anchor="end" fill="#0f5c86" font-size="11.5">100</text>
+<text x="682" y="282.3" fill="#b31b28" font-size="11.5">2,0</text>
+<line x1="44" y1="223.2" x2="674" y2="223.2" stroke="#e6e8ea" stroke-width="1"/>
+<text x="36" y="227.2" text-anchor="end" fill="#0f5c86" font-size="11.5">125</text>
+<text x="682" y="227.2" fill="#b31b28" font-size="11.5">2,5</text>
+<line x1="44" y1="168.0" x2="674" y2="168.0" stroke="#e6e8ea" stroke-width="1"/>
+<text x="36" y="172.0" text-anchor="end" fill="#0f5c86" font-size="11.5">150</text>
+<text x="682" y="172.0" fill="#b31b28" font-size="11.5">3,0</text>
+<line x1="44.0" y1="168" x2="44.0" y2="499.0" stroke="#e6e8ea" stroke-width="1"/>
+<text x="44.0" y="515.0" text-anchor="middle" fill="#6c7176" font-size="11.5">2000</text>
+<line x1="137.9" y1="168" x2="137.9" y2="499.0" stroke="#e6e8ea" stroke-width="1"/>
+<text x="137.9" y="515.0" text-anchor="middle" fill="#6c7176" font-size="11.5">2004</text>
+<line x1="231.8" y1="168" x2="231.8" y2="499.0" stroke="#e6e8ea" stroke-width="1"/>
+<text x="231.8" y="515.0" text-anchor="middle" fill="#6c7176" font-size="11.5">2008</text>
+<line x1="325.7" y1="168" x2="325.7" y2="499.0" stroke="#e6e8ea" stroke-width="1"/>
+<text x="325.7" y="515.0" text-anchor="middle" fill="#6c7176" font-size="11.5">2012</text>
+<line x1="419.7" y1="168" x2="419.7" y2="499.0" stroke="#e6e8ea" stroke-width="1"/>
+<text x="419.7" y="515.0" text-anchor="middle" fill="#6c7176" font-size="11.5">2016</text>
+<line x1="513.6" y1="168" x2="513.6" y2="499.0" stroke="#e6e8ea" stroke-width="1"/>
+<text x="513.6" y="515.0" text-anchor="middle" fill="#6c7176" font-size="11.5">2020</text>
+<line x1="607.5" y1="168" x2="607.5" y2="499.0" stroke="#e6e8ea" stroke-width="1"/>
+<text x="607.5" y="515.0" text-anchor="middle" fill="#6c7176" font-size="11.5">2024</text>
+<line x1="44" y1="499.0" x2="674" y2="499.0" stroke="#14171a" stroke-width="1"/>
+<text x="44" y="531.0" fill="#0f5c86" font-size="11.5">Brent, dólares por barril (eje izquierdo)</text>
+<text x="674" y="531.0" text-anchor="end" fill="#b31b28" font-size="11.5">Gasolina 95, euros por litro (eje derecho)</text>
+<line x1="83.1" y1="34" x2="83.1" y2="499.0" stroke="#c07d18" stroke-width="1.1" opacity="0.65"/>
+<line x1="118.3" y1="34" x2="118.3" y2="499.0" stroke="#c07d18" stroke-width="1.1" opacity="0.65"/>
+<line x1="177.0" y1="34" x2="177.0" y2="499.0" stroke="#c07d18" stroke-width="1.1" opacity="0.65"/>
+<line x1="243.6" y1="34" x2="243.6" y2="499.0" stroke="#c07d18" stroke-width="1.1" opacity="0.65"/>
+<line x1="249.4" y1="54" x2="249.4" y2="499.0" stroke="#c07d18" stroke-width="1.1" opacity="0.65"/>
+<line x1="304.2" y1="74" x2="304.2" y2="499.0" stroke="#c07d18" stroke-width="1.1" opacity="0.65"/>
+<line x1="392.3" y1="34" x2="392.3" y2="499.0" stroke="#c07d18" stroke-width="1.1" opacity="0.65"/>
+<line x1="407.9" y1="54" x2="407.9" y2="499.0" stroke="#c07d18" stroke-width="1.1" opacity="0.65"/>
+<line x1="419.7" y1="74" x2="419.7" y2="499.0" stroke="#c07d18" stroke-width="1.1" opacity="0.65"/>
+<line x1="474.4" y1="94" x2="474.4" y2="499.0" stroke="#c07d18" stroke-width="1.1" opacity="0.65"/>
+<line x1="505.7" y1="114" x2="505.7" y2="499.0" stroke="#c07d18" stroke-width="1.1" opacity="0.65"/>
+<line x1="517.5" y1="134" x2="517.5" y2="499.0" stroke="#c07d18" stroke-width="1.1" opacity="0.65"/>
+<line x1="562.5" y1="154" x2="562.5" y2="499.0" stroke="#c07d18" stroke-width="1.1" opacity="0.65"/>
+<line x1="601.6" y1="114" x2="601.6" y2="499.0" stroke="#c07d18" stroke-width="1.1" opacity="0.65"/>
+<line x1="656.4" y1="54" x2="656.4" y2="499.0" stroke="#c07d18" stroke-width="1.1" opacity="0.65"/>
+<line x1="670.1" y1="34" x2="670.1" y2="499.0" stroke="#c07d18" stroke-width="1.1" opacity="0.65"/>
+<rect x="68.3" y="17.5" width="29.8" height="14.5" fill="#fff"/>
+<text x="83.1" y="28" text-anchor="middle" fill="#14171a" font-size="11.5" font-weight="600">11-S</text>
+<rect x="103.5" y="17.5" width="29.8" height="14.5" fill="#fff"/>
+<text x="118.3" y="28" text-anchor="middle" fill="#14171a" font-size="11.5" font-weight="600">Irak</text>
+<rect x="152.5" y="17.5" width="49.1" height="14.5" fill="#fff"/>
+<text x="177.0" y="28" text-anchor="middle" fill="#14171a" font-size="11.5" font-weight="600">Katrina</text>
+<rect x="209.4" y="17.5" width="68.4" height="14.5" fill="#fff"/>
+<text x="243.6" y="28" text-anchor="middle" fill="#14171a" font-size="11.5" font-weight="600">Pico 133 $</text>
+<rect x="250.4" y="37.5" width="42.6" height="14.5" fill="#fff"/>
+<text x="252.4" y="48" text-anchor="start" fill="#14171a" font-size="11.5" font-weight="600">Lehman</text>
+<rect x="253.9" y="57.5" width="100.6" height="14.5" fill="#fff"/>
+<text x="304.2" y="68" text-anchor="middle" fill="#14171a" font-size="11.5" font-weight="600">Primavera Árabe</text>
+<rect x="332.3" y="17.5" width="119.9" height="14.5" fill="#fff"/>
+<text x="392.3" y="28" text-anchor="middle" fill="#14171a" font-size="11.5" font-weight="600">La OPEP no recorta</text>
+<rect x="408.9" y="37.5" width="107.0" height="14.5" fill="#fff"/>
+<text x="410.9" y="48" text-anchor="start" fill="#14171a" font-size="11.5" font-weight="600">Acuerdo con Irán</text>
+<rect x="420.7" y="57.5" width="94.2" height="14.5" fill="#fff"/>
+<text x="422.7" y="68" text-anchor="start" fill="#14171a" font-size="11.5" font-weight="600">Mínimo de 2016</text>
+<rect x="475.4" y="77.5" width="139.2" height="14.5" fill="#fff"/>
+<text x="477.4" y="88" text-anchor="start" fill="#14171a" font-size="11.5" font-weight="600">EE. UU. deja el pacto</text>
+<rect x="421.7" y="97.5" width="139.2" height="14.5" fill="#fff"/>
+<text x="423.7" y="108" text-anchor="start" fill="#14171a" font-size="11.5" font-weight="600">Ataque a Arabia Saudí</text>
+<rect x="518.5" y="117.5" width="55.5" height="14.5" fill="#fff"/>
+<text x="520.5" y="128" text-anchor="start" fill="#14171a" font-size="11.5" font-weight="600">Covid-19</text>
+<rect x="537.9" y="137.5" width="49.1" height="14.5" fill="#fff"/>
+<text x="562.5" y="148" text-anchor="middle" fill="#14171a" font-size="11.5" font-weight="600">Ucrania</text>
+<rect x="564.2" y="97.5" width="74.8" height="14.5" fill="#fff"/>
+<text x="601.6" y="108" text-anchor="middle" fill="#14171a" font-size="11.5" font-weight="600">Israel-Gaza</text>
+<rect x="574.1" y="37.5" width="81.3" height="14.5" fill="#fff"/>
+<text x="653.4" y="48" text-anchor="end" fill="#14171a" font-size="11.5" font-weight="600">Irán / Ormuz</text>
+<rect x="574.9" y="17.5" width="94.2" height="14.5" fill="#fff"/>
+<text x="667.1" y="28" text-anchor="end" fill="#14171a" font-size="11.5" font-weight="600">Nueva escalada</text>
+<circle cx="83.1" cy="442.5" r="2.8" fill="#c07d18"/>
+<circle cx="118.3" cy="431.5" r="2.8" fill="#c07d18"/>
+<circle cx="177.0" cy="360.2" r="2.8" fill="#c07d18"/>
+<circle cx="243.6" cy="206.1" r="2.8" fill="#c07d18"/>
+<circle cx="249.4" cy="341.0" r="2.8" fill="#c07d18"/>
+<circle cx="304.2" cy="270.1" r="2.8" fill="#c07d18"/>
+<circle cx="392.3" cy="323.7" r="2.8" fill="#c07d18"/>
+<circle cx="407.9" cy="374.2" r="2.8" fill="#c07d18"/>
+<circle cx="419.7" cy="431.3" r="2.8" fill="#c07d18"/>
+<circle cx="474.4" cy="329.1" r="2.8" fill="#c07d18"/>
+<circle cx="505.7" cy="360.4" r="2.8" fill="#c07d18"/>
+<circle cx="517.5" cy="428.4" r="2.8" fill="#c07d18"/>
+<circle cx="562.5" cy="284.7" r="2.8" fill="#c07d18"/>
+<circle cx="601.6" cy="299.1" r="2.8" fill="#c07d18"/>
+<circle cx="656.4" cy="342.6" r="2.8" fill="#c07d18"/>
+<circle cx="670.1" cy="247.1" r="2.8" fill="#c07d18"/>
+<rect x="32.2" y="480.5" width="139.1" height="14.5" fill="#f2f4f5"/><text x="101.7" y="491.0" text-anchor="middle" fill="#6c7176" font-size="11.0">gasolina: medias anuales</text>
+<line x1="161.4" y1="329.5" x2="674.0" y2="330.3" stroke="#0f5c86" stroke-width="1.6" stroke-dasharray="7 5" opacity="0.75"/>
+<line x1="161.4" y1="387.7" x2="674.0" y2="322.3" stroke="#b31b28" stroke-width="1.6" stroke-dasharray="7 5" opacity="0.75"/>
+<path d="M 44.0 442.7 L 46.0 437.7 L 47.9 438.3 L 49.9 448.8 L 51.8 437.8 L 53.8 433.2 L 55.7 435.7 L 57.7 432.4 L 59.7 425.9 L 61.6 430.7 L 63.6 427.2 L 65.5 442.4 L 67.5 442.5 L 69.4 438.3 L 71.4 444.9 L 73.3 442.4 L 75.3 436.5 L 77.3 437.5 L 79.2 444.7 L 81.2 442.3 L 83.1 442.5 L 85.1 453.7 L 87.0 457.5 L 89.0 457.7 L 91.0 456.1 L 92.9 454.2 L 94.9 446.7 L 96.8 442.2 L 98.8 443.1 L 100.7 445.9 L 102.7 442.2 L 104.7 440.2 L 106.6 436.3 L 108.6 438.2 L 110.5 445.3 L 112.5 436.5 L 114.4 430.2 L 116.4 426.7 L 118.3 431.5 L 120.3 443.8 L 122.3 441.9 L 124.2 438.0 L 126.2 436.4 L 128.1 433.0 L 130.1 439.2 L 132.0 433.7 L 134.0 435.6 L 136.0 433.2 L 137.9 430.0 L 139.9 430.9 L 141.8 424.8 L 143.8 424.9 L 145.7 416.1 L 147.7 421.4 L 149.7 414.7 L 151.6 404.7 L 153.6 403.7 L 155.5 389.2 L 157.5 403.9 L 159.4 411.6 L 161.4 400.8 L 163.3 398.6 L 165.3 381.8 L 167.3 384.5 L 169.2 391.6 L 171.2 379.1 L 173.1 372.1 L 175.1 357.8 L 177.0 360.2 L 179.0 369.8 L 181.0 377.1 L 182.9 373.5 L 184.9 360.0 L 186.8 366.1 L 188.8 362.1 L 190.7 344.0 L 192.7 345.0 L 194.7 347.7 L 196.6 336.4 L 198.6 337.4 L 200.5 362.3 L 202.5 371.4 L 204.4 369.3 L 206.4 361.1 L 208.3 380.5 L 210.3 372.0 L 212.3 362.1 L 214.2 350.1 L 216.2 350.7 L 218.1 342.2 L 220.1 329.2 L 222.0 342.9 L 224.0 328.7 L 226.0 317.3 L 227.9 295.1 L 229.9 298.3 L 231.8 295.6 L 233.8 289.4 L 235.7 270.3 L 237.7 258.3 L 239.7 228.0 L 241.6 207.0 L 243.6 206.1 L 245.5 249.1 L 247.5 284.4 L 249.4 341.0 L 251.4 383.3 L 253.3 410.8 L 255.3 403.1 L 257.3 403.4 L 259.2 396.3 L 261.2 388.3 L 263.1 372.6 L 265.1 347.6 L 267.0 356.8 L 269.0 339.0 L 271.0 349.7 L 272.9 338.4 L 274.9 329.8 L 276.8 334.7 L 278.8 330.9 L 280.7 336.3 L 282.7 325.0 L 284.7 311.8 L 286.6 331.4 L 288.6 334.0 L 290.5 332.2 L 292.5 329.0 L 294.4 327.2 L 296.4 316.6 L 298.3 310.8 L 300.3 297.2 L 302.3 286.0 L 304.2 270.1 L 306.2 246.0 L 308.1 227.0 L 310.1 245.3 L 312.0 247.8 L 314.0 240.9 L 316.0 255.8 L 317.9 250.0 L 319.9 257.3 L 321.8 254.6 L 323.8 261.0 L 325.7 254.7 L 327.7 235.7 L 329.7 222.2 L 331.6 234.8 L 333.6 255.5 L 335.5 289.0 L 337.5 272.6 L 339.4 248.9 L 341.4 250.0 L 343.3 252.5 L 345.3 258.3 L 347.3 257.4 L 349.2 249.7 L 351.2 242.9 L 353.1 259.6 L 355.1 273.4 L 357.0 272.7 L 359.0 271.9 L 361.0 260.8 L 362.9 253.4 L 364.9 252.7 L 366.8 258.3 L 368.8 261.1 L 370.7 254.6 L 372.7 260.4 L 374.7 258.7 L 376.6 261.8 L 378.6 261.2 L 380.5 257.3 L 382.5 252.3 L 384.4 263.4 L 386.4 274.8 L 388.3 284.8 L 390.3 306.1 L 392.3 323.7 L 394.2 361.4 L 396.2 393.6 L 398.1 370.8 L 400.1 375.7 L 402.0 367.7 L 404.0 357.6 L 406.0 363.3 L 407.9 374.2 L 409.9 396.3 L 411.8 393.9 L 413.8 392.1 L 415.7 401.3 L 417.7 415.1 L 419.7 431.3 L 421.6 428.0 L 423.6 414.7 L 425.5 407.2 L 427.5 395.9 L 429.4 392.5 L 431.4 399.8 L 433.3 397.8 L 435.3 396.2 L 437.3 389.7 L 439.2 400.3 L 441.2 381.4 L 443.1 378.6 L 445.1 377.9 L 447.0 385.2 L 449.0 383.6 L 451.0 387.9 L 452.9 396.7 L 454.9 392.0 L 456.8 384.9 L 458.8 375.1 L 460.7 372.1 L 462.7 360.6 L 464.7 357.0 L 466.6 346.6 L 468.6 354.9 L 470.5 353.3 L 472.5 339.9 L 474.4 329.1 L 476.4 334.8 L 478.3 335.2 L 480.3 339.0 L 482.3 324.9 L 484.2 320.2 L 486.2 356.1 L 488.1 372.4 L 490.1 367.9 L 492.0 357.9 L 494.0 353.1 L 496.0 341.8 L 497.9 341.6 L 499.9 357.3 L 501.8 357.9 L 503.8 368.7 L 505.7 360.4 L 507.7 367.2 L 509.7 359.5 L 511.6 350.5 L 513.6 358.5 L 515.5 376.2 L 517.5 428.4 L 519.4 458.4 L 521.4 434.2 L 523.3 410.1 L 525.3 403.6 L 527.3 400.3 L 529.2 408.7 L 531.2 410.3 L 533.1 404.8 L 535.1 388.7 L 537.0 378.1 L 539.0 361.6 L 541.0 354.7 L 542.9 356.0 L 544.9 347.8 L 546.8 337.6 L 548.8 333.1 L 550.7 342.9 L 552.7 334.6 L 554.7 314.7 L 556.6 320.1 L 558.6 335.3 L 560.5 308.1 L 562.5 284.7 L 564.4 240.3 L 566.4 268.2 L 568.3 248.9 L 570.3 228.2 L 572.3 252.0 L 574.2 277.3 L 576.2 300.9 L 578.1 293.1 L 580.1 297.3 L 582.0 320.4 L 584.0 316.9 L 586.0 316.8 L 587.9 325.9 L 589.9 312.2 L 591.8 332.5 L 593.8 333.9 L 595.7 322.2 L 597.7 308.9 L 599.7 292.2 L 601.6 299.1 L 603.6 316.0 L 605.5 327.7 L 607.5 322.2 L 609.4 314.8 L 611.4 310.5 L 613.3 300.5 L 615.3 318.6 L 617.3 317.5 L 619.2 311.1 L 621.2 321.7 L 623.1 335.7 L 625.1 332.1 L 627.0 334.9 L 629.0 336.0 L 631.0 324.1 L 632.9 332.5 L 634.9 338.5 L 636.8 348.7 L 638.8 356.8 L 640.7 341.4 L 642.7 342.2 L 644.7 349.2 L 646.6 349.0 L 648.6 356.6 L 650.5 358.2 L 652.5 361.0 L 654.4 352.0 L 656.4 342.6 L 658.3 271.4 L 660.3 240.2 L 662.3 262.6 L 664.2 310.6 L 666.2 314.2 L 668.1 298.0 L 670.1 247.1 L 672.0 225.5 L 674.0 287.9" fill="none" stroke="#0f5c86" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M 55.7 408.6 L 79.2 410.1 L 102.7 409.5 L 126.2 408.9 L 149.7 402.6" fill="none" stroke="#b31b28" stroke-width="1.7" stroke-dasharray="5 4" stroke-linejoin="round"/>
+<circle cx="55.7" cy="408.6" r="2.6" fill="#b31b28"/>
+<circle cx="79.2" cy="410.1" r="2.6" fill="#b31b28"/>
+<circle cx="102.7" cy="409.5" r="2.6" fill="#b31b28"/>
+<circle cx="126.2" cy="408.9" r="2.6" fill="#b31b28"/>
+<circle cx="149.7" cy="402.6" r="2.6" fill="#b31b28"/>
+<line x1="149.7" y1="402.6" x2="161.4" y2="405.4" stroke="#b31b28" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M 658.3 312.2 L 660.3 297.9 L 662.3 296.1 L 664.2 302.6 L 666.2 305.2 L 668.1 296.2 L 670.1 284.1 L 672.0 276.0 L 674.0 293.6" fill="none" stroke="#b31b28" stroke-width="1.5" stroke-dasharray="2 3" opacity="0.95" stroke-linejoin="round"/>
+<path d="M 161.4 405.4 L 163.3 401.7 L 165.3 399.4 L 167.3 396.6 L 169.2 396.1 L 171.2 393.5 L 173.1 389.3 L 175.1 386.0 L 177.0 379.3 L 179.0 382.8 L 181.0 390.4 L 182.9 391.8 L 184.9 388.6 L 186.8 388.8 L 188.8 387.5 L 190.7 382.3 L 192.7 378.3 L 194.7 378.9 L 196.6 375.1 L 198.6 376.3 L 200.5 386.2 L 202.5 392.3 L 204.4 393.6 L 206.4 392.8 L 208.3 394.4 L 210.3 393.4 L 212.3 388.4 L 214.2 383.7 L 216.2 379.1 L 218.1 378.5 L 220.1 379.0 L 222.0 382.3 L 224.0 381.8 L 226.0 381.6 L 227.9 378.4 L 229.9 377.6 L 231.8 377.1 L 233.8 376.7 L 235.7 374.8 L 237.7 373.1 L 239.7 366.8 L 241.6 361.3 L 243.6 359.8 L 245.5 366.9 L 247.5 369.5 L 249.4 379.5 L 251.4 393.9 L 253.3 401.5 L 255.3 403.4 L 257.3 398.7 L 259.2 398.1 L 261.2 394.1 L 263.1 391.1 L 265.1 382.3 L 267.0 383.2 L 269.0 379.0 L 271.0 383.0 L 272.9 383.4 L 274.9 380.5 L 276.8 381.9 L 278.8 377.6 L 280.7 377.4 L 282.7 372.4 L 284.7 368.9 L 286.6 369.4 L 288.6 370.1 L 290.5 370.0 L 292.5 370.6 L 294.4 370.3 L 296.4 370.1 L 298.3 367.5 L 300.3 362.6 L 302.3 359.2 L 304.2 357.3 L 306.2 353.3 L 308.1 349.9 L 310.1 350.1 L 312.0 353.6 L 314.0 351.3 L 316.0 352.2 L 317.9 350.3 L 319.9 353.7 L 321.8 355.7 L 323.8 356.5 L 325.7 348.2 L 327.7 344.0 L 329.7 337.8 L 331.6 335.5 L 333.6 342.7 L 335.5 347.7 L 337.5 344.3 L 339.4 335.3 L 341.4 333.4 L 343.3 338.4 L 345.3 347.5 L 347.3 347.2 L 349.2 342.8 L 351.2 336.0 L 353.1 337.9 L 355.1 343.3 L 357.0 343.1 L 359.0 341.3 L 361.0 339.3 L 362.9 338.6 L 364.9 339.2 L 366.8 343.8 L 368.8 345.8 L 370.7 344.3 L 372.7 345.1 L 374.7 345.3 L 376.6 344.7 L 378.6 343.1 L 380.5 342.2 L 382.5 340.5 L 384.4 340.2 L 386.4 343.5 L 388.3 343.4 L 390.3 347.9 L 392.3 352.8 L 394.2 360.5 L 396.2 374.3 L 398.1 368.0 L 400.1 360.1 L 402.0 357.2 L 404.0 354.0 L 406.0 352.6 L 407.9 353.2 L 409.9 361.6 L 411.8 368.2 L 413.8 370.3 L 415.7 370.6 L 417.7 372.0 L 419.7 375.7 L 421.6 379.7 L 423.6 377.6 L 425.5 373.1 L 427.5 369.9 L 429.4 368.2 L 431.4 370.9 L 433.3 373.4 L 435.3 371.4 L 437.3 368.7 L 439.2 370.1 L 441.2 366.5 L 443.1 361.9 L 445.1 361.0 L 447.0 363.4 L 449.0 362.6 L 451.0 364.5 L 452.9 367.8 L 454.9 369.4 L 456.8 367.7 L 458.8 365.4 L 460.7 365.9 L 462.7 362.8 L 464.7 362.6 L 466.6 360.9 L 468.6 362.3 L 470.5 363.7 L 472.5 359.4 L 474.4 354.3 L 476.4 352.3 L 478.3 353.2 L 480.3 352.6 L 482.3 351.5 L 484.2 350.6 L 486.2 355.0 L 488.1 363.7 L 490.1 366.3 L 492.0 362.6 L 494.0 359.3 L 496.0 353.3 L 497.9 349.3 L 499.9 353.3 L 501.8 353.4 L 503.8 353.5 L 505.7 354.4 L 507.7 355.0 L 509.7 355.8 L 511.6 355.1 L 513.6 353.2 L 515.5 355.5 L 517.5 363.9 L 519.4 376.9 L 521.4 380.0 L 523.3 375.6 L 525.3 371.0 L 527.3 370.5 L 529.2 370.5 L 531.2 371.0 L 533.1 371.8 L 535.1 369.1 L 537.0 365.1 L 539.0 361.5 L 541.0 355.0 L 542.9 353.3 L 544.9 350.5 L 546.8 347.8 L 548.8 344.3 L 550.7 342.7 L 552.7 341.1 L 554.7 336.4 L 556.6 332.4 L 558.6 335.6 L 560.5 332.8 L 562.5 324.3 L 564.4 301.6 L 566.4 299.6 L 568.3 288.9 L 570.3 266.3 L 572.3 273.7 L 574.2 297.3 L 576.2 308.2 L 578.1 307.7 L 580.1 304.5 L 582.0 320.1 L 584.0 319.9 L 586.0 318.1 L 587.9 318.5 L 589.9 317.9 L 591.8 323.3 L 593.8 323.1 L 595.7 321.3 L 597.7 311.3 L 599.7 306.5 L 601.6 312.2 L 603.6 321.0 L 605.5 328.0 L 607.5 329.3 L 609.4 324.2 L 611.4 320.3 L 613.3 314.6 L 615.3 315.2 L 617.3 319.8 L 619.2 320.2 L 621.2 324.1 L 623.1 332.3 L 625.1 333.8 L 627.0 332.8 L 629.0 331.5 L 631.0 326.9 L 632.9 325.5 L 634.9 330.5 L 636.8 334.5 L 638.8 338.1 L 640.7 336.4 L 642.7 334.5 L 644.7 335.5 L 646.6 335.6 L 648.6 336.6 L 650.5 335.6 L 652.5 337.3 L 654.4 340.1 L 656.4 337.7 L 658.3 320.6 L 660.3 330.0 L 662.3 328.4 L 664.2 334.3 L 666.2 325.6 L 668.1 310.3 L 670.1 290.7 L 672.0 301.2 L 674.0 320.3" fill="none" stroke="#b31b28" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="44" y="552.0" fill="#6c7176" font-size="11.5">Rebajas fiscales en España</text>
+<rect x="566.4" y="543.0" width="15.7" height="9" fill="#c07d18"/>
+<rect x="658.3" y="543.0" width="15.7" height="9" fill="#c07d18"/>
+<rect x="663.0" y="555.0" width="8" height="8" fill="#c07d18"/>
+<text x="658.0" y="563.0" text-anchor="end" fill="#c07d18" font-size="11.5" font-weight="600">Descuento de 20 cts/l, abr-dic 2022</text>
+<rect x="663.0" y="570.0" width="8" height="8" fill="#c07d18"/>
+<text x="658.0" y="578.0" text-anchor="end" fill="#c07d18" font-size="11.5" font-weight="600">IVA al 10&#160;% y rebajas del IEH, desde marzo de 2026</text>
+</svg></div>
+<p class="hint"><span class="hint-pantalla">Desliza el gráfico si lo ves cortado. En la zona sombreada de 2000 a 2004 la
+gasolina son medias anuales, las únicas que publica MITECO de esos años; el Brent es mensual en todo
+el gráfico. A partir de enero de 2005 las dos series son mensuales. Las rectas discontinuas son las
+tendencias lineales de 2005 a 2026.</span><span class="hint-papel">Zona sombreada: gasolina en
+medias anuales (2000-2004). Rectas discontinuas: tendencias lineales 2005-2026.</span></p>
+
+<h2>Dónde estamos ahora: dos meses en direcciones opuestas</h2>
+<p>Octubre de 2026 es uno de los meses más anómalos de la serie. El Brent subió otro 9&#160;% hasta
+una media de <b>123,9 dólares</b>, la 4.ª más alta de la serie, con un máximo
+de 135,5 dólares el 2 de octubre y un descenso progresivo después, hasta
+120,2 el día 30. Y, al mismo tiempo, la gasolina <b>bajó</b> un
+5&#160;%, hasta 1,793 euros por litro.</p>
+<p>No es un error de los datos: es fiscalidad. El 1 de octubre entró en vigor una rebaja del impuesto
+de hidrocarburos de 20 céntimos por litro, frente a los 5 de septiembre. Esos 15 céntimos de
+diferencia, más el IVA que ya no se cobra sobre ellos, se comieron entera la subida del crudo. Sin
+la rebaja, el litro habría superado los 2 euros.</p>
+<p>Noviembre fue lo contrario. El aplazamiento de nuevos ataques sobre Irán y los contactos
+diplomáticos para reabrir Ormuz dieron la vuelta al mercado: el Brent pasó de 107,4 dólares
+el 2 de noviembre a 90,2 el día 10, y se movió entre
+91,2 y 95,4 hasta el 24. La última semana repuntó cuatro sesiones seguidas, hasta 99,9 dólares
+el 27, por los ataques hutíes contra instalaciones petroleras saudíes y los
+petroleros alcanzados por minas en Ormuz, y cerró el mes en 99,1. La media de noviembre
+es de <b>95,7 dólares</b>, un 23&#160;% por debajo de octubre: la
+<b>7.ª mayor caída mensual</b> en porcentaje de los 262 cambios mes a mes de la serie,
+y <b>la mayor de toda la serie en dólares</b>,
+28,3 dólares menos por barril.</p>
+<p>El surtidor siguió esta vez, aunque con la amortiguación de siempre. Las cinco lecturas semanales
+del Boletín Petrolero encadenan bajadas, de 1,730 a 1,497 euros,
+23 céntimos dentro del mismo mes, y dejan una media de
+<b>1,620 euros</b>, un 10&#160;% menos que en octubre. El repunte del barril
+de la última semana todavía no había llegado al poste el día 30. La proporción es la que cabía
+esperar: el barril se deja un 23&#160;% y el litro un 10&#160;%, porque una
+parte del precio no se mueve con el crudo. En el litro de noviembre hay 27,3 céntimos de
+impuesto de hidrocarburos —los 47,3 de tarifa menos los 20 de rebaja—, que son una
+cantidad fija, más 28,1 de IVA; entre los dos, el 34&#160;% de lo que
+se paga.</p>
+<p>La OPEP+ se reunió el 29 de noviembre: mantuvo la oferta sin cambios, prorrogó el recorte vigente
+hasta junio de 2027 y aplazó a junio el reparto de las cuotas de 2027. Queda por tanto la
+incertidumbre sobre la oferta del año que viene, y el repunte de la última semana de noviembre
+recuerda que la prima de riesgo de Oriente Medio no ha desaparecido.</p>
+
+<h2>Qué habría costado el litro sin las ayudas</h2>
+<p>Las rebajas fiscales amortiguan el golpe, pero también tapan lo que está pasando con el crudo.
+Merece la pena verlo por separado. La línea discontinua del gráfico siguiente es el precio que habría
+tenido la gasolina en 2026 si no se hubiera tocado ningún impuesto.</p>
+<p>La reconstrucción es directa, porque el Boletín Petrolero publica también el precio de cada
+semana <b>sin impuestos</b>, calculado con los impuestos que estaban en vigor cada día. El precio sin
+ayudas es ese precio más el impuesto de hidrocarburos ordinario, 47,27 céntimos, y el
+IVA del 21&#160;% encima de todo. Así se deshacen a la vez las dos rebajas del Real Decreto-ley 7/2026
+—que entre el 22 de marzo y el 30 de junio bajó el IVA del 21&#160;% al 10&#160;% <b>y</b> el impuesto de
+hidrocarburos de 472,69 a 359,00 euros por cada 1.000 litros— y las rebajas del impuesto especial de
+julio en adelante. Y los meses en que una medida entra a mitad de mes se ponderan solos: cada lectura
+del boletín es la media de los siete días que terminan en su lunes, así que la de marzo solo recoge
+los días con el decreto en vigor. Por eso marzo se queda en 8 céntimos de ayuda.</p>
+<div class="blk"><figure><svg viewBox="0 0 720 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Gasolina 95 en 2026 con ayudas fiscales y sin ellas, junto al Brent">
+<rect x="215.0" y="46" width="457.0" height="244.0" fill="#c07d18" opacity="0.10"/>
+<text x="443.5" y="38.0" text-anchor="middle" fill="#c07d18" font-size="11.5" font-weight="600">con ayudas fiscales vigentes</text>
+<line x1="46" y1="290.0" x2="672" y2="290.0" stroke="#e6e8ea" stroke-width="1"/>
+<text x="38" y="294.0" text-anchor="end" fill="#b31b28" font-size="11.5">1,30</text>
+<text x="680" y="294.0" fill="#0f5c86" font-size="11.5">60</text>
+<line x1="46" y1="249.3" x2="672" y2="249.3" stroke="#e6e8ea" stroke-width="1"/>
+<text x="38" y="253.3" text-anchor="end" fill="#b31b28" font-size="11.5">1,45</text>
+<text x="680" y="253.3" fill="#0f5c86" font-size="11.5">75</text>
+<line x1="46" y1="208.7" x2="672" y2="208.7" stroke="#e6e8ea" stroke-width="1"/>
+<text x="38" y="212.7" text-anchor="end" fill="#b31b28" font-size="11.5">1,60</text>
+<text x="680" y="212.7" fill="#0f5c86" font-size="11.5">90</text>
+<line x1="46" y1="168.0" x2="672" y2="168.0" stroke="#e6e8ea" stroke-width="1"/>
+<text x="38" y="172.0" text-anchor="end" fill="#b31b28" font-size="11.5">1,75</text>
+<text x="680" y="172.0" fill="#0f5c86" font-size="11.5">105</text>
+<line x1="46" y1="127.3" x2="672" y2="127.3" stroke="#e6e8ea" stroke-width="1"/>
+<text x="38" y="131.3" text-anchor="end" fill="#b31b28" font-size="11.5">1,90</text>
+<text x="680" y="131.3" fill="#0f5c86" font-size="11.5">120</text>
+<line x1="46" y1="86.7" x2="672" y2="86.7" stroke="#e6e8ea" stroke-width="1"/>
+<text x="38" y="90.7" text-anchor="end" fill="#b31b28" font-size="11.5">2,05</text>
+<text x="680" y="90.7" fill="#0f5c86" font-size="11.5">135</text>
+<line x1="46" y1="46.0" x2="672" y2="46.0" stroke="#e6e8ea" stroke-width="1"/>
+<text x="38" y="50.0" text-anchor="end" fill="#b31b28" font-size="11.5">2,20</text>
+<text x="680" y="50.0" fill="#0f5c86" font-size="11.5">150</text>
+<text x="46.0" y="308.0" text-anchor="middle" fill="#6c7176" font-size="11.5">ene</text>
+<text x="108.6" y="308.0" text-anchor="middle" fill="#6c7176" font-size="11.5">feb</text>
+<text x="171.2" y="308.0" text-anchor="middle" fill="#6c7176" font-size="11.5">mar</text>
+<text x="233.8" y="308.0" text-anchor="middle" fill="#6c7176" font-size="11.5">abr</text>
+<text x="296.4" y="308.0" text-anchor="middle" fill="#6c7176" font-size="11.5">may</text>
+<text x="359.0" y="308.0" text-anchor="middle" fill="#6c7176" font-size="11.5">jun</text>
+<text x="421.6" y="308.0" text-anchor="middle" fill="#6c7176" font-size="11.5">jul</text>
+<text x="484.2" y="308.0" text-anchor="middle" fill="#6c7176" font-size="11.5">ago</text>
+<text x="546.8" y="308.0" text-anchor="middle" fill="#6c7176" font-size="11.5">sep</text>
+<text x="609.4" y="308.0" text-anchor="middle" fill="#6c7176" font-size="11.5">oct</text>
+<text x="672.0" y="308.0" text-anchor="middle" fill="#6c7176" font-size="11.5">nov</text>
+<line x1="46" y1="290.0" x2="672" y2="290.0" stroke="#14171a" stroke-width="1"/>
+<path d="M 46.0 272.1 L 108.6 260.5 L 171.2 173.1 L 233.8 134.7 L 296.4 162.2 L 359.0 221.1 L 421.6 225.6 L 484.2 205.7 L 546.8 143.2 L 609.4 116.7 L 672.0 193.3" fill="none" stroke="#0f5c86" stroke-width="1.8" stroke-linejoin="round" opacity="0.85"/>
+<path d="M 46.0 252.0 L 108.6 246.1 L 171.2 183.4 L 233.8 148.4 L 296.4 144.0 L 359.0 159.9 L 421.6 166.2 L 484.2 144.1 L 546.8 114.3 L 609.4 94.4 L 672.0 137.7" fill="none" stroke="#b31b28" stroke-width="1.8" stroke-dasharray="4 3"/>
+<path d="M 46.0 252.0 L 108.6 246.1 L 171.2 204.0 L 233.8 227.2 L 296.4 223.2 L 359.0 237.6 L 421.6 216.4 L 484.2 178.8 L 546.8 130.7 L 609.4 156.5 L 672.0 203.3" fill="none" stroke="#b31b28" stroke-width="2.2" stroke-linejoin="round"/>
+<line x1="296.4" y1="223.2" x2="296.4" y2="144.0" stroke="#14171a" stroke-width="2.2"/>
+<line x1="291.4" y1="223.2" x2="301.4" y2="223.2" stroke="#14171a" stroke-width="1.6"/>
+<line x1="291.4" y1="144.0" x2="301.4" y2="144.0" stroke="#14171a" stroke-width="1.6"/>
+<rect x="303.4" y="175.1" width="37.9" height="15.5" fill="#fff" opacity="0.9"/>
+<text x="306.4" y="187.6" fill="#14171a" font-size="11.5" font-weight="600">29 cts</text>
+<circle cx="609.4" cy="94.4" r="3.4" fill="#fff" stroke="#b31b28" stroke-width="1.8"/>
+<text x="609.4" y="85.4" text-anchor="middle" fill="#b31b28" font-size="11.0" font-weight="600">2,02 €</text>
+<text x="46" y="324" fill="#b31b28" font-size="12.0">Gasolina 95, euros por litro (izquierda)</text>
+<text x="672" y="324" text-anchor="end" fill="#0f5c86" font-size="12.0">Brent, dólares por barril (derecha)</text>
+</svg></figure>
+<p class="key"><span class="k"><i style="background:#b31b28"></i>Gasolina, precio real pagado</span>
+<span class="k"><span class="pg-dash" style="color:#b31b28"></span>Gasolina, sin las ayudas
+fiscales</span>
+<span class="k"><i style="background:#0f5c86"></i>Brent</span></p></div>
+<p>El resultado tiene dos lecturas distintas, y conviene no confundirlas. <b>El mes de mayor brecha
+es mayo</b>, con 29 céntimos por litro: fue el periodo en que las dos
+rebajas coincidieron a pleno rendimiento. Pero <b>el mes en que el precio sin ayudas habría sido más
+alto es octubre</b>, con <b>2,02 euros</b> frente a los 1,79 que se
+pagaron: ahí la brecha es de 23 céntimos, menor que en primavera, pero
+cae sobre un precio de partida mucho más alto. Es el único mes de 2026 que habría superado los 2 euros,
+a un paso del récord de la serie, los 2,11 euros de junio de 2022.</p>
+<p>Dicho de otro modo: la subida del crudo de este otoño ha sido tan fuerte como la de 2022, pero en
+el surtidor no se ha visto porque el Estado ha ido absorbiendo entre 6 y
+29 céntimos por litro según el mes, 20 de media entre marzo y
+noviembre. Es una transferencia real al bolsillo del conductor, no un truco contable, pero conviene
+saber que el precio que se ve en el poste no refleja lo que está haciendo el mercado.</p>
+<p>Dos cautelas sobre este cálculo. La primera: supone que, sin las rebajas, el precio antes de
+impuestos habría sido el mismo, es decir, que las rebajas llegaron íntegras al surtidor. Es el
+supuesto más simple y probablemente generoso, así que la línea discontinua es un <b>techo</b> de lo
+que se habría pagado, no una estimación central. La segunda, sobre 2022, que parece comparable y no
+lo es: la bonificación de 20 céntimos de aquel año se descontaba al pagar, y el Boletín Petrolero
+publicó siempre el precio de mostrador, anterior al descuento. Esa serie ya está libre de ayuda y no
+necesita corrección. Eso tiene una consecuencia para la comparación de arriba: los
+2,11 euros de 2022 son precio de mostrador, y el conductor de entonces pagó unos 20
+céntimos menos.</p>
+
+<h2>Los dieciséis momentos que marcan el gráfico</h2>
+<ul class="ev">
+<li><span>11-S</span><div>Los atentados del 11 de septiembre hunden el tráfico aéreo y la demanda <em>(sep 2001)</em></div></li>
+<li><span>Irak</span><div>Invasión de Irak <em>(mar 2003)</em></div></li>
+<li><span>Katrina</span><div>El huracán toca tierra el 29 de agosto; el parón del refino del golfo de México se ve en el precio de septiembre <em>(sep 2005)</em></div></li>
+<li><span>Pico 133 $</span><div>Máximo de la serie: 133 $ de media mensual y 143,95 $ en el spot del 3 de julio <em>(jul 2008)</em></div></li>
+<li><span>Lehman</span><div>Lehman quiebra el 15 de septiembre y la demanda se hunde desde octubre: de 133 a 40 $ en cinco meses <em>(oct 2008)</em></div></li>
+<li><span>Primavera Árabe</span><div>Revueltas árabes y guerra de Libia <em>(feb 2011)</em></div></li>
+<li><span>La OPEP no recorta</span><div>La OPEP mantiene producción frente al fracking: el barril se desploma <em>(nov 2014)</em></div></li>
+<li><span>Acuerdo con Irán</span><div>El acuerdo nuclear anticipa el regreso del crudo iraní al mercado <em>(jul 2015)</em></div></li>
+<li><span>Mínimo de 2016</span><div>Exceso de oferta global: el Brent baja de 31 $, el mes más barato desde 2004 salvo la Covid <em>(ene 2016)</em></div></li>
+<li><span>EE. UU. deja el pacto</span><div>Washington se retira del acuerdo nuclear y resanciona a Irán <em>(may 2018)</em></div></li>
+<li><span>Ataque a Arabia Saudí</span><div>Ataque con drones y misiles contra Abqaiq, la mayor planta de procesado de crudo de Arabia Saudí <em>(sep 2019)</em></div></li>
+<li><span>Covid-19</span><div>Confinamientos globales y guerra de precios Rusia-Arabia Saudí <em>(mar 2020)</em></div></li>
+<li><span>Ucrania</span><div>Invasión rusa de Ucrania <em>(feb 2022)</em></div></li>
+<li><span>Israel-Gaza</span><div>La guerra en Gaza reaviva la prima de riesgo en Oriente Medio <em>(oct 2023)</em></div></li>
+<li><span>Irán / Ormuz</span><div>Guerra en Irán y cierre parcial del estrecho de Ormuz <em>(feb 2026)</em></div></li>
+<li><span>Nueva escalada</span><div>Ataques a petroleros y OPEP+ sin recortar: el Brent escala hasta 135,5 $ el 2 de octubre <em>(sep 2026)</em></div></li>
+</ul>
+
+<h2>Lo que cuenta el gráfico</h2>
+<p>El primer tramo es casi plano en el surtidor: entre 2000 y 2004 la media anual del litro se movió
+apenas siete céntimos, entre 0,806 y 0,874 euros. El
+barril, que en el gráfico es mensual también en esos años, se movió bastante más de lo que sugieren
+sus medias anuales, de 24 a 38 dólares: fue de 18,7 dólares en
+diciembre de 2001 a 49,8 en octubre de
+2004. Un euro fuerte frente al dólar absorbió buena parte de esa subida.</p>
+<p>A partir de 2005 las dos líneas empiezan a bailar juntas. El pico de julio de 2008, con el Brent
+en 133 dólares de media mensual, y el desplome posterior se ven en las dos
+series. Lo mismo ocurre en 2014, cuando la OPEP decide no recortar producción frente al fracking
+estadounidense, y en la primavera de 2020, cuando el confinamiento hunde el barril hasta los
+18,4 dólares de media en abril y la gasolina baja a 1,106 euros en abril y
+1,079 en mayo, su nivel más bajo desde diciembre de 2009.</p>
+<p>La invasión de Ucrania en 2022 y los dos choques de 2026 son los episodios más recientes. En casi
+todos el patrón es idéntico: el barril salta primero y el surtidor lo sigue con unas semanas de
+retraso, con menos amplitud. La excepción es 2026, y es la novedad de este año.</p>
+
+<div class="pull">En cada mitad de la serie mensual —2005-2014 y 2015-2026— las dos
+correlacionan al 0,89-0,91. En los 263 meses
+juntos, solo al 0,56. La diferencia no es ruido: es que el precio ha cambiado de suelo.</div>
+
+<h2>2026, el año en que la fiscalidad rompió el vínculo</h2>
+<p>En los 262 cambios mensuales de la serie, las dos series se mueven en direcciones opuestas
+60 veces, un 23&#160;% de los meses. Normalmente son desfases pequeños de
+unas semanas. Pero si se ordenan esas divergencias por tamaño, <b>las dos mayores después de mayo de
+2020 son de 2026</b>, y las dos se explican por una medida fiscal:</p>
+<ul class="ev">
+<li><span>Abril de 2026</span><div>el barril sube un 13,7&#160;% y el litro cae un 5,3&#160;%: primer mes completo con el IVA al 10&#160;% y la rebaja del impuesto especial</div></li>
+<li><span>Octubre de 2026</span><div>el barril sube un 8,6&#160;% y el litro cae un 5,0&#160;%: la rebaja del impuesto de hidrocarburos pasa de 5 a 20 céntimos</div></li>
+</ul>
+<p>Solo mayo de 2020 produjo una divergencia mayor, y por el motivo inverso: el barril rebotó un
+60&#160;% desde el suelo de abril mientras el litro seguía bajando un
+2&#160;%, porque el surtidor aún estaba digiriendo el desplome del mes
+anterior. Dicho de otro modo: en un año normal el crudo manda y el calendario fiscal es ruido de
+fondo; en 2026 ha sido al revés. Para leer la parte derecha del gráfico hay que mirar las dos cosas a
+la vez.</p>
+
+<h2>La tendencia de fondo: el barril no sube, el litro sí</h2>
+<p>Las dos rectas discontinuas del gráfico son regresiones lineales sobre el periodo con datos
+mensuales, de 2005 a 2026. El resultado es más rotundo de lo que sugiere la vista: la tendencia
+del Brent va de 77 a 76 dólares, es decir, <b>plana</b>. La de la gasolina va
+de 1,01 a 1,60 euros, <b>un 59&#160;% arriba</b>. Ni siquiera la escalada de
+este otoño cambia esa foto: con 123,9 dólares de media, octubre de 2026 es solo el
+4.º mes más caro de la serie, por detrás de
+julio de 2008, junio de 2008 y marzo de
+2012. El barril vuelve a estar alto, pero ya estuvo igual de alto hace quince
+años.</p>
+<p>Conviene un matiz: esa recta del Brent depende mucho de dónde se empiece. Si se toma desde 2000,
+el barril sí sube con claridad, porque los años 2000-2004 fueron excepcionalmente baratos. Lo que no
+cambia con la ventana es que el litro sube más y de forma más regular que el barril.</p>
+<p>La explicación se puede repartir. Comparando dos años completos, 2005 y 2024, el litro pasó de
+96,4 a 157,8 céntimos, 61,5 céntimos más. Con el precio sin impuestos que
+publica el boletín (42,8 y 83,2 céntimos), esa subida se reparte así:</p>
+<ul class="ev">
+<li><span>19,3 céntimos</span><div>coste del crudo, una vez pasado a euros por litro</div></li>
+<li><span>21,1 céntimos</span><div>refino, biocarburantes, logística y margen comercial</div></li>
+<li><span>21,1 céntimos</span><div>impuestos: el especial subió 7,0 y el IVA 14,1, al
+pasar del 16&#160;% al 21&#160;% y aplicarse sobre una base mayor</div></li>
+</ul>
+<p>Es decir, aproximadamente un tercio cada bloque: dos de cada tres céntimos de subida no vienen del
+barril.</p>
+
+<h2>Por qué el surtidor nunca cae tanto como el barril</h2>
+<p>De cada litro de gasolina 95 que se pagó en España en 2024, esto es lo que se llevó cada
+concepto:</p>
+<div class="blk"><figure><svg viewBox="0 0 720 108" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Composición del precio de un litro de gasolina 95 en 2024">
+<rect x="0.0" y="0" width="379.4" height="44" fill="#0f5c86"/>
+<text x="189.7" y="28" text-anchor="middle" fill="#fff" font-size="15" font-weight="600">83,2</text>
+<text x="189.7" y="66" text-anchor="middle" fill="#6c7176" font-size="11.5">53&#160;%</text>
+<rect x="379.4" y="0" width="215.6" height="44" fill="#b31b28"/>
+<text x="487.2" y="28" text-anchor="middle" fill="#fff" font-size="15" font-weight="600">47,3</text>
+<text x="487.2" y="66" text-anchor="middle" fill="#6c7176" font-size="11.5">30&#160;%</text>
+<rect x="595.1" y="0" width="124.9" height="44" fill="#dd8b90"/>
+<text x="657.5" y="28" text-anchor="middle" fill="#fff" font-size="15" font-weight="600">27,4</text>
+<text x="657.5" y="66" text-anchor="middle" fill="#6c7176" font-size="11.5">17&#160;%</text>
+<line x1="379.4" y1="80" x2="720" y2="80" stroke="#14171a" stroke-width="1"/>
+<text x="720.0" y="99" text-anchor="end" fill="#14171a" font-size="12.5">Impuestos: 74,7 céntimos, el 47&#160;% de lo que pagas</text>
+</svg></figure>
+<p class="key"><span class="k"><i style="background:#0f5c86"></i>Producto: crudo, refino, logística y margen</span><span class="k"><i style="background:#b31b28"></i>Impuesto de hidrocarburos</span><span class="k"><i style="background:#dd8b90"></i>IVA</span></p></div>
+<p>El impuesto de hidrocarburos son <b>47,27 céntimos por litro</b> (472,69 euros
+por cada 1.000 litros), una cantidad fija por litro que no se movió entre 2019 y 2025, por mucho que el
+barril pasara de 20 a 130 dólares; en 2026, como se ve más abajo, el Gobierno la ha cambiado cinco
+veces. Encima se aplica un IVA del 21&#160;% que sí es proporcional, y que además grava el propio impuesto
+especial. Ese bloque fijo actúa como un suelo: cuando el crudo se desploma, buena parte del precio
+del litro sigue intacta.</p>
+<p>El efecto se ve bien en abril de 2020. El barril cayó a 18,4 dólares de media
+mensual, un 76&#160;% por debajo de su media desde 2005, pero la
+gasolina solo bajó a 1,106 euros. El precio sin impuestos de ese mes, según el boletín,
+era de 44 céntimos: el 60&#160;% de lo que se pagaba en el surtidor eran
+impuestos.</p>
+<p>En 2026 la fiscalidad ha vuelto a mover el gráfico, y por eso aparece marcada en él. El calendario
+ha sido este. Entre el <b>22 de marzo y el 30 de junio</b>, el Real Decreto-ley 7/2026 rebajó dos
+tributos a la vez: el IVA de los carburantes del 21&#160;% al 10&#160;% y el tipo del impuesto de hidrocarburos
+de la gasolina 95, de 472,69 a 359,00 euros por cada 1.000 litros (11,4 céntimos menos
+por litro). La nota de prensa del Ministerio de Hacienda del 20 de marzo cifraba el efecto conjunto
+en bajar el litro de en torno a 1,80 euros a 1,51, una cuenta que solo cuadra con las dos rebajas juntas: con
+la del IVA sola habría salido 1,64. El <b>1 de julio</b> volvió el IVA del 21&#160;% y la ayuda quedó solo
+en el impuesto especial, en escalera: 15, 10 y 5 céntimos en julio, agosto y septiembre. Y desde el
+<b>1 de octubre</b>, 20 céntimos. Todos esos tipos coinciden con las tablas fiscales del propio
+boletín de la Comisión.</p>
+<p>El calendario previsto se alargó por el camino. El plan original del Real Decreto-ley 25/2026 era
+20 céntimos en octubre, 13 en noviembre y 6 en diciembre, en escalera descendente. Pero el decreto
+llevaba una cláusula de salvaguarda: si el IPC interanual de un carburante, medido con la subclase del
+INE y por separado para gasolina y gasóleo, supera el 15&#160;%, su rebaja vuelve al máximo de 20
+céntimos, con un desfase de dos meses entre el dato y su efecto. Saltó las dos veces. Para diciembre
+decidía el IPC de octubre, publicado como definitivo el 13 de noviembre: la gasolina marcó un
+<b>20,7&#160;%</b> interanual y el gasóleo un 36,2&#160;%, los dos por encima del umbral, así que <b>noviembre y
+diciembre se quedan los dos en 20 céntimos</b> en lugar de los 13 y 6 previstos. Conviene no confundir
+ese 20,7&#160;% con la variación del precio medio que mide este documento, que para octubre fue del
+21,8&#160;%: son dos estadísticas distintas, y la que activa
+la cláusula es la del INE.</p>
+<p><b>Y a partir de enero, nada garantizado.</b> La rebaja vence el 31 de diciembre de 2026 y, a
+10 de diciembre, no se ha aprobado ningún decreto que la prorrogue: el Consejo de Ministros del 9 no
+la incluyó. El Gobierno está en funciones tras
+las elecciones generales y el nuevo Congreso se constituye el 23 de diciembre. Si no hay prórroga, el
+1 de enero el impuesto vuelve a sus 47,27 céntimos y el litro sube de golpe unos
+24 céntimos, los 20 de la rebaja más su IVA.</p>
+
+<div class="note"><b>Dos avisos sobre lo que ves.</b> Entre abril y diciembre de 2022 estuvo vigente
+una bonificación estatal de 20 céntimos por litro que se descontaba al pagar. El gráfico muestra el
+precio de mostrador, así que en ese tramo el consumidor pagó realmente unos 20 céntimos menos por
+litro. Y todo 2026 mezcla efecto crudo y efecto fiscal: sin las rebajas de impuestos, la subida del
+surtidor habría sido bastante mayor, como se ve en el gráfico del precio sin ayudas.</div>
+
+<h2>¿Suben más rápido de lo que bajan?</h2>
+<p>Es la pregunta con la que empezó este análisis, y la respuesta corta es que <b>con datos mensuales
+no se puede afirmar</b>. Las cifras apuntan en la dirección del tópico de los <i>cohetes y
+plumas</i>, pero la diferencia es pequeña al lado del margen de error.</p>
+<p>Para medirlo bien hay que quitar de en medio los impuestos, porque en estos veinte años han
+cambiado muchas veces: el impuesto especial en 2009, 2019 y cinco veces en 2026; el IVA del 16&#160;% al
+18&#160;% en 2010 y al 21&#160;% en 2012, y al 10&#160;% y de vuelta al 21&#160;% en 2026; y el céntimo sanitario y el
+tramo autonómico que lo sustituyó, distintos en cada comunidad, hasta 2018. Cada uno de esos cambios mueve el precio del
+surtidor sin que el barril tenga nada que ver. Por eso el cálculo se hace sobre el <b>precio sin
+impuestos</b> que publica el propio boletín, que los descuenta todos. Además se dejan fuera los
+9 meses en que entró en vigor un cambio de impuestos nacionales (junio de 2009; julio de 2010; septiembre de 2012; enero de 2019; marzo de 2026; julio de 2026; agosto de 2026; septiembre de 2026; octubre de 2026):
+aunque el precio sin impuestos ya no lleva el impuesto, en esos meses puede recoger cómo se reparte el
+cambio entre el surtidor y el margen. Quedan 252 meses.</p>
+<div class="blk"><figure><svg viewBox="0 0 720 236" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Traslación de las subidas y bajadas del barril al precio de la gasolina">
+<text x="150" y="12" fill="#6c7176" font-size="11.5">céntimos por litro por cada 10 $ de variación del barril</text>
+<text x="0" y="36" fill="#14171a" font-size="12" font-weight="600">Precio sin impuestos: estimación principal</text>
+<text x="8" y="63" fill="#6c7176" font-size="11.5">barril al alza</text>
+<rect x="150" y="46" width="295.1" height="26" fill="#b31b28"/>
+<rect x="445.1" y="46" width="165.4" height="26" fill="#e6b6ba"/>
+<text x="297.5" y="64" text-anchor="middle" fill="#fff" font-size="12.5" font-weight="600">4,0</text>
+<text x="528.8" y="64" text-anchor="middle" fill="#14171a" font-size="12">2,3</text>
+<text x="620.5" y="64" fill="#6c7176" font-size="12">= 6,2</text>
+<text x="8" y="95" fill="#6c7176" font-size="11.5">barril a la baja</text>
+<rect x="150" y="78" width="260.5" height="26" fill="#0f5c86"/>
+<rect x="410.5" y="78" width="100.2" height="26" fill="#aecada"/>
+<text x="280.2" y="96" text-anchor="middle" fill="#fff" font-size="12.5" font-weight="600">3,5</text>
+<text x="461.6" y="96" text-anchor="middle" fill="#14171a" font-size="12">1,4</text>
+<text x="520.7" y="96" fill="#6c7176" font-size="12">= 4,9</text>
+<text x="0" y="132" fill="#14171a" font-size="12" font-weight="600">Precio del surtidor, con impuestos y ayudas: distorsionado</text>
+<text x="8" y="159" fill="#6c7176" font-size="11.5">barril al alza</text>
+<rect x="150" y="142" width="363.2" height="26" fill="#b31b28"/>
+<rect x="513.2" y="142" width="2.0" height="26" fill="#e6b6ba"/>
+<text x="331.6" y="160" text-anchor="middle" fill="#fff" font-size="12.5" font-weight="600">4,9</text>
+<text x="523.1" y="160" fill="#6c7176" font-size="12">= 4,9 (4,9 + 0,0)</text>
+<text x="8" y="191" fill="#6c7176" font-size="11.5">barril a la baja</text>
+<rect x="150" y="174" width="303.4" height="26" fill="#0f5c86"/>
+<rect x="453.4" y="174" width="144.2" height="26" fill="#aecada"/>
+<text x="301.7" y="192" text-anchor="middle" fill="#fff" font-size="12.5" font-weight="600">4,1</text>
+<text x="526.5" y="192" text-anchor="middle" fill="#14171a" font-size="12">2,0</text>
+<text x="607.7" y="192" fill="#6c7176" font-size="12">= 6,0</text>
+</svg></figure>
+<p class="key"><span class="k"><i style="background:#b31b28"></i>Barril al alza: se traslada el mismo mes</span><span class="k"><i style="background:#e6b6ba"></i>…y el mes siguiente</span><span class="k"><i style="background:#0f5c86"></i>Barril a la baja: el mismo mes</span><span class="k"><i style="background:#aecada"></i>…y el mes siguiente</span></p></div>
+<p>En céntimos por litro antes de impuestos, y por cada 10 dólares que se mueve el barril:</p>
+<ul class="ev">
+<li><span>Cuando sube</span><div>el litro sube <b>6,2 céntimos</b> en dos meses: 4,0 el
+mismo mes y 2,3 el siguiente</div></li>
+<li><span>Cuando baja</span><div>el litro baja <b>4,9 céntimos</b> en dos meses: 3,5 el
+mismo mes y 1,4 el siguiente</div></li>
+<li><span>Primer mes</span><div>0,5 céntimos más de subida que de bajada, un
+13&#160;% más; margen de error al 95&#160;%, de −1,6 a 2,6 céntimos</div></li>
+<li><span>Mes siguiente</span><div>0,9 céntimos más; margen de error,
+de −0,5 a 2,2 céntimos</div></li>
+<li><span>Total a dos meses</span><div><b>1,3 céntimos más</b>; margen de error,
+de −1,2 a 3,9 céntimos</div></li>
+</ul>
+<p class="metodo">Las sumas y diferencias se calculan sin redondear. Márgenes de error con errores
+robustos a la autocorrelación (Newey-West).</p>
+<p>Para situar las cifras: una traslación completa de 10 dólares serían 5,1 céntimos
+sin impuestos con el cambio euro-dólar medio de 2005 y 5,8 con el de 2024; en el surtidor, con el
+IVA, unos 7,5 céntimos cuando sube y 5,9 cuando baja. En dos meses las subidas
+llegan enteras, e incluso algo más (6,2 frente a 5,1-5,8), y las bajadas, en su
+mayor parte.</p>
+<p>La lectura de esas cifras tiene dos partes. La matemática: si el barril sube 10 dólares y luego
+baja otros 10, a los dos meses el litro está 1,3 céntimos más caro que al principio. El primer
+mes apenas distingue (4,0 céntimos de una subida frente a 3,5 de una bajada); la
+diferencia aparece el mes siguiente (2,3 frente a 1,4). A los dos meses las bajadas se
+quedan más cortas; las estimaciones a más plazo del apartado siguiente sugieren que el resto llega
+después, aunque sin significación estadística. Repetido muchas veces, eso funcionaría como un
+<b>trinquete</b>: la gasolina subiría aunque el barril volviera siempre al mismo sitio. La
+estadística: los márgenes de error incluyen el cero, así que con estos datos no se puede descartar
+que la diferencia real sea nula. Los residuos del modelo están autocorrelacionados (0,25
+de un mes al siguiente), y por eso el criterio adecuado son los errores robustos de Newey-West: con
+ellos el contraste del total da t = 1,04 y el del primer mes,
+0,44. Con errores clásicos serían 1,75 y
+0,62: todos por debajo de 2.</p>
+<p>La barra de abajo del gráfico hace el cálculo sobre el precio del surtidor tal como se
+publica, con impuestos y ayudas y con los 261 meses, también los de cambio fiscal, y sirve para ver por qué no hay que hacerlo así: ahí la gasolina
+subiría 4,9 céntimos por cada 10 dólares de subida y bajaría <b>6,0</b> por cada 10 de
+bajada, es decir, <b>parecería bajar más de lo que sube</b>. Es el efecto de las rebajas fiscales de
+2026, que fabrican bajadas del precio que el cálculo lee como si fueran mercado.</p>
+
+<div class="note"><b>Hasta qué punto es sólido este resultado.</b>
+<ul>
+<li><b>Depende de qué meses entren.</b> Con los 261 meses, incluidos los de cambio
+fiscal, la diferencia total sube a 1,5 céntimos: t = 1,38
+con errores robustos y 2,18 con clásicos, así que solo con el criterio
+clásico sería significativa. Pero en esos meses el precio sin impuestos también recoge cómo se
+trasladan los cambios de impuestos, que no tienen que ver con el barril.</li>
+<li><b>Un solo mes lo mueve.</b> Quitando un único mes, la t robusta del total va de
+0,65 (sin marzo de 2022) a
+1,37 (sin noviembre de 2026); con errores clásicos,
+de 0,88 a 2,21. Con errores robustos ninguno cruza el umbral;
+con los clásicos, bastaría quitar uno solo de 4 meses
+(noviembre de 2026, agosto de 2022, mayo de 2020 o abril de 2026) para cruzarlo. Es lo poco que hace
+falta para mover la respuesta.</li>
+<li><b>Una corrección respecto a la versión anterior.</b> El modelo publicado el 9 de diciembre
+separaba mal el efecto del mes siguiente: lo atribuía según el barril subiera o bajara en el mes
+actual, no en el mes del cambio. Daba 6,1 y 5,2 céntimos y un primer mes un 31&#160;% más
+rápido. Con el efecto bien separado, el primer mes casi no distingue y la diferencia aparece después;
+la diferencia a dos meses pasa de 0,8 a 1,3 céntimos y la cuenta del trinquete, de 49 a
+79. Sigue sin ser significativa con errores robustos.</li>
+<li><b>Lo que haría falta.</b> Más frecuencia, no más años. El boletín publica 1.093
+lecturas semanales desde 2005, cuatro veces más observaciones que meses, y la asimetría, si existe,
+se juega en semanas y no en meses. Es el siguiente paso del análisis.</li>
+</ul></div>
+
+<p>Un apunte que sí mejora al quitar los impuestos: la correlación de las variaciones mensuales con
+el barril pasa de 0,72 en el precio del surtidor a <b>0,78</b> en
+el precio sin impuestos. Quitado el ruido fiscal, el barril y la gasolina se parecen algo más.</p>
+
+<h2>Por qué un retraso no explica la subida</h2>
+<p>Si el barril no sube y el litro sí, la tentación es echarle la culpa a la asimetría. Las cuentas
+dicen otra cosa, y para verlo hay que separar dos ideas: la asimetría mide <b>velocidad</b>, cuánto se
+mueve el litro en los meses siguientes a un cambio del barril; el 59&#160;% de la tendencia
+de la gasolina es un cambio de <b>nivel</b> en veinte años. Lo primero no lleva automáticamente a lo
+segundo.</p>
+<p><b>«Plano» no quiere decir que el crudo no haya subido.</b> La recta de tendencia del Brent sale
+horizontal porque los años caros, 2008 y 2011-2014, quedan en mitad del periodo. En medias anuales,
+el barril pasó de 54 dólares en 2005 a 81 en 2024, y además el
+dólar se encareció: costaba 0,80 euros y pasó a costar 0,92. El
+crudo, ya en euros por litro, subió de 27,5 a 46,8 céntimos. Por eso los
+61,5 céntimos que subió el litro entre esos dos años se reparten en tercios: 19,3 de crudo,
+21,1 de impuestos y 21,1 de refino, biocarburantes, logística y margen. La asimetría, si
+existe, solo puede estar en ese último tercio.</p>
+<p><b>Si la diferencia medida fuera permanente, no sería demasiado pequeña para explicar la
+subida: sería demasiado grande.</b> Entre 2005 y 2024 el barril hizo unos 589 dólares
+de idas y vueltas mensuales. Si cada bajada de 10 dólares dejara 1,3 céntimos sin devolver para
+siempre, el precio sin impuestos habría acumulado unos <b>79 céntimos</b> de subida
+extra. Pero todo el bloque de refino, biocarburantes, logística y margen subió 21. Es un
+argumento de verosimilitud, no una prueba: los propios modelos lo compensan con su término constante,
+−0,20 céntimos al mes, unos −48 céntimos
+entre 2005 y 2024, lo que equivale a que otros costes bajen poco a poco. Pero una caída de costes de ese tamaño durante
+veinte años sería difícil de creer, así que lo más probable es que la mayor parte de la diferencia
+sea un retraso que acaba cerrándose.</p>
+<p><b>Al alargar el horizonte, las estimaciones apuntan en esa dirección.</b> El gráfico acumula
+cuántos céntimos ha trasladado el litro sin impuestos tras un movimiento de 10 dólares del barril. La
+brecha se abre hasta <b>2,5 céntimos a los 5 meses</b> y a los 12 meses
+se queda en <b>0,6</b>: 5,9 céntimos si sube frente a 5,3 si
+baja. Más de la mitad de ese cierre, el 58&#160;%, viene de que la curva de las subidas
+retrocede (de 7,0 a 5,9); el resto, de que lleguen las bajadas (de
+4,5 a 5,3).
+Y el margen de error es amplio. A los 5 meses, t = 1,35 con errores
+robustos (2,38 con clásicos, que aquí sí pasarían de 2). A los 12 meses, la diferencia
+puede estar entre −3,4 y 4,5 céntimos. Los datos
+encajan mejor con un retraso, el patrón de los <i>cohetes y plumas</i>, en el que las bajadas tardan
+más pero acaban llegando, que con un trinquete, pero no lo demuestran.</p>
+<figure><div class="chart"><svg viewBox="0 0 720 185" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Céntimos por litro trasladados, acumulados, tras una subida y tras una bajada de 10 dólares del barril, de 1 a 12 meses">
+<line x1="44" y1="145.0" x2="628" y2="145.0" stroke="#e6e8ea"/>
+<text x="36" y="149.0" text-anchor="end" fill="#6c7176" font-size="11.5">2</text>
+<line x1="44" y1="128.3" x2="628" y2="128.3" stroke="#e6e8ea"/>
+<text x="36" y="132.3" text-anchor="end" fill="#6c7176" font-size="11.5">3</text>
+<line x1="44" y1="111.6" x2="628" y2="111.6" stroke="#e6e8ea"/>
+<text x="36" y="115.6" text-anchor="end" fill="#6c7176" font-size="11.5">4</text>
+<line x1="44" y1="94.9" x2="628" y2="94.9" stroke="#e6e8ea"/>
+<text x="36" y="98.9" text-anchor="end" fill="#6c7176" font-size="11.5">5</text>
+<line x1="44" y1="78.1" x2="628" y2="78.1" stroke="#e6e8ea"/>
+<text x="36" y="82.1" text-anchor="end" fill="#6c7176" font-size="11.5">6</text>
+<line x1="44" y1="61.4" x2="628" y2="61.4" stroke="#e6e8ea"/>
+<text x="36" y="65.4" text-anchor="end" fill="#6c7176" font-size="11.5">7</text>
+<line x1="44" y1="44.7" x2="628" y2="44.7" stroke="#e6e8ea"/>
+<text x="36" y="48.7" text-anchor="end" fill="#6c7176" font-size="11.5">8</text>
+<line x1="44" y1="28.0" x2="628" y2="28.0" stroke="#e6e8ea"/>
+<text x="36" y="32.0" text-anchor="end" fill="#6c7176" font-size="11.5">9</text>
+<text x="44.0" y="163.0" text-anchor="middle" fill="#6c7176" font-size="11.5">1</text>
+<text x="150.2" y="163.0" text-anchor="middle" fill="#6c7176" font-size="11.5">3</text>
+<text x="309.5" y="163.0" text-anchor="middle" fill="#6c7176" font-size="11.5">6</text>
+<text x="468.7" y="163.0" text-anchor="middle" fill="#6c7176" font-size="11.5">9</text>
+<text x="628.0" y="163.0" text-anchor="middle" fill="#6c7176" font-size="11.5">12</text>
+<text x="336.0" y="181" text-anchor="middle" fill="#6c7176" font-size="11.5">horizonte en meses (1 = mes del movimiento del barril)</text>
+<line x1="44" y1="145" x2="628" y2="145" stroke="#14171a"/>
+<text x="0" y="12" fill="#6c7176" font-size="11.5">céntimos por litro sin impuestos, acumulados, por cada 10 $ de variación del barril</text>
+<polygon points="44.0,101.1 97.1,74.4 150.2,74.1 203.3,67.1 256.4,60.8 309.5,66.5 362.5,77.2 415.6,88.2 468.7,91.5 521.8,90.6 574.9,86.4 628.0,79.8 628.0,89.0 574.9,91.9 521.8,99.9 468.7,104.2 415.6,103.3 362.5,104.7 309.5,98.5 256.4,102.7 203.3,102.4 150.2,101.8 97.1,96.9 44.0,113.1" fill="#b31b28" opacity="0.08"/>
+<polyline points="44.0,101.1 97.1,74.4 150.2,74.1 203.3,67.1 256.4,60.8 309.5,66.5 362.5,77.2 415.6,88.2 468.7,91.5 521.8,90.6 574.9,86.4 628.0,79.8" fill="none" stroke="#b31b28" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="44.0" cy="101.1" r="2.6" fill="#b31b28"/>
+<circle cx="97.1" cy="74.4" r="2.6" fill="#b31b28"/>
+<circle cx="150.2" cy="74.1" r="2.6" fill="#b31b28"/>
+<circle cx="203.3" cy="67.1" r="2.6" fill="#b31b28"/>
+<circle cx="256.4" cy="60.8" r="2.6" fill="#b31b28"/>
+<circle cx="309.5" cy="66.5" r="2.6" fill="#b31b28"/>
+<circle cx="362.5" cy="77.2" r="2.6" fill="#b31b28"/>
+<circle cx="415.6" cy="88.2" r="2.6" fill="#b31b28"/>
+<circle cx="468.7" cy="91.5" r="2.6" fill="#b31b28"/>
+<circle cx="521.8" cy="90.6" r="2.6" fill="#b31b28"/>
+<circle cx="574.9" cy="86.4" r="2.6" fill="#b31b28"/>
+<circle cx="628.0" cy="79.8" r="2.6" fill="#b31b28"/>
+<text x="636" y="83.8" fill="#b31b28" font-size="11.5" font-weight="600">5,9 si sube</text>
+<polyline points="44.0,113.1 97.1,96.9 150.2,101.8 203.3,102.4 256.4,102.7 309.5,98.5 362.5,104.7 415.6,103.3 468.7,104.2 521.8,99.9 574.9,91.9 628.0,89.0" fill="none" stroke="#0f5c86" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="44.0" cy="113.1" r="2.6" fill="#0f5c86"/>
+<circle cx="97.1" cy="96.9" r="2.6" fill="#0f5c86"/>
+<circle cx="150.2" cy="101.8" r="2.6" fill="#0f5c86"/>
+<circle cx="203.3" cy="102.4" r="2.6" fill="#0f5c86"/>
+<circle cx="256.4" cy="102.7" r="2.6" fill="#0f5c86"/>
+<circle cx="309.5" cy="98.5" r="2.6" fill="#0f5c86"/>
+<circle cx="362.5" cy="104.7" r="2.6" fill="#0f5c86"/>
+<circle cx="415.6" cy="103.3" r="2.6" fill="#0f5c86"/>
+<circle cx="468.7" cy="104.2" r="2.6" fill="#0f5c86"/>
+<circle cx="521.8" cy="99.9" r="2.6" fill="#0f5c86"/>
+<circle cx="574.9" cy="91.9" r="2.6" fill="#0f5c86"/>
+<circle cx="628.0" cy="89.0" r="2.6" fill="#0f5c86"/>
+<text x="636" y="93.0" fill="#0f5c86" font-size="11.5" font-weight="600">5,3 si baja</text>
+<line x1="256.4" y1="60.8" x2="256.4" y2="102.7" stroke="#14171a" stroke-width="1.6"/>
+<text x="263.4" y="85.7" fill="#14171a" font-size="11.5" font-weight="600">2,5 cts</text>
+</svg></div></figure>
+<p class="metodo">Cada punto es una regresión distinta: la variación mensual del barril se separa en
+subida y bajada y su efecto se acumula hasta ese horizonte (precio sin impuestos, sin los
+9 meses de cambio fiscal, 242-253
+meses). El punto de dos meses es el cálculo del apartado anterior.</p>
+<p>En resumen: el 59&#160;% viene, a partes casi iguales, del crudo en euros, de los
+impuestos y del bloque de refino, biocarburantes, logística y margen. Dentro de ese bloque, el
+retraso en trasladar las bajadas sería, según las estimaciones, una parte pequeña y en buena medida
+transitoria, aunque los datos mensuales no permiten afirmarlo con seguridad. Lo demás es lo que cuesta refinar, mezclar biocarburantes, transportar y vender el combustible;
+con estos datos no se puede repartir más fino.</p>
+
+<footer>
+<p class="pie-titulo">Fuentes y aviso legal</p>
+Brent: precio spot Europe Brent FOB de la U.S. Energy Information Administration, cotizaciones diarias
+y medias mensuales, descargadas de la réplica pública datasets/oil-prices y contrastadas con FRED
+(DCOILBRENTEU).<br>
+Gasolina 2005-2026: precio medio nacional de la gasolina eurosúper 95, con impuestos y sin
+impuestos, del fichero histórico oficial del Boletín Petrolero Semanal de la Comisión Europea
+(«Price developments 2005 onwards»), con los datos remitidos por MITECO; lecturas hasta el 30 de
+noviembre de 2026. Media mensual: media de las lecturas semanales del mes. Se ha corregido una
+incoherencia del fichero oficial (precio sin impuestos de la semana del 5 de agosto de 2024).<br>
+Gasolina 2000-2004: MITECO, informes anuales de precios de carburantes y combustibles. Tipos de
+cambio euro-dólar: BCE, medias anuales de referencia. Medidas fiscales: BOE, Ministerio de Hacienda, Agencia Tributaria y tablas fiscales del
+Boletín Petrolero. Datos cerrados a noviembre de 2026; consultados el 10 de diciembre de 2026.
+<p class="aviso"><b>Aviso.</b> Este es un análisis personal e independiente, elaborado con datos públicos de fuentes oficiales. No es un informe oficial, no representa la opinión de ninguna empresa o institución, tampoco la de mi empleador, y no constituye asesoramiento financiero ni de inversión. Se ha revisado con cuidado, pero puede contener errores, y el autor no se responsabiliza del uso que se haga de esta información.</p>
+<p class="aviso"><b>© 2026 Marc Gili Vicioso. Todos los derechos reservados.</b> No se permite reproducir, distribuir ni utilizar este informe, sus textos o sus gráficos, total o parcialmente, sin autorización expresa y por escrito del autor. Se permiten citas breves mencionando la fuente y enlazando a esta página. Los datos de origen son públicos y pertenecen a sus respectivas fuentes.</p>
+</footer>
+</div></body></html>
