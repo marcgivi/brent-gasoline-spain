@@ -26,7 +26,8 @@ html,body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:
   font-size:.78rem;line-height:1.5;color:var(--color-fg-muted)}
 .pg-pie-web a{color:inherit}
 /* insertado en la portada: la portada ya lleva el titulo */
-.insertado .pg-title,.insertado .pg-aviso,.insertado .pg-pie-web{display:none}
+.web-nav{font-size:.85rem;margin:0 0 14px;color:#5f656b}.web-nav a{color:#5f656b}
+.insertado .pg-title,.insertado .pg-aviso,.insertado .pg-pie-web,.insertado .web-nav{display:none}
 .insertado #dash-root{padding-top:4px}
 
 .pg-aviso { margin-top: var(--cds-gap-lg); padding-top: var(--cds-gap-sm); border-top: 1px solid var(--color-border-line);
@@ -130,7 +131,7 @@ window.dash = (function () {
   };
   // si esta dentro de un iframe del mismo sitio, le dice su altura a la pagina madre
   const avisar = () => {
-    try { if (window.parent !== window) window.parent.postMessage({ dashAltura: document.documentElement.scrollHeight }, '*'); }
+    try { if (window.parent !== window) window.parent.postMessage({ dashAltura: Math.ceil(document.getElementById('dash-root').getBoundingClientRect().height) }, '*'); }
     catch (e) { /* sin madre accesible */ }
   };
   return {
@@ -150,6 +151,8 @@ window.dash = (function () {
 </head>
 <body>
 <div id="dash-root">
+<nav class="web-nav"><a href="./">← Portada</a> &nbsp;·&nbsp; <a href="informe.html">Informe</a> &nbsp;·&nbsp; <a href="resumen.html">Resumen</a></nav>
+
 <div class="pg">
 
   <header class="pg-head">
@@ -1745,7 +1748,12 @@ dash.calc('tendencia_gasolina', {
 <script>
   dash._arrancar();
   let _t = null;
-  window.addEventListener('resize', () => { clearTimeout(_t); _t = setTimeout(() => dash.setParams({}), 150); });
+  let _ancho = window.innerWidth;
+  window.addEventListener('resize', () => {
+    if (window.innerWidth === _ancho) return;
+    _ancho = window.innerWidth;
+    clearTimeout(_t); _t = setTimeout(() => dash.setParams({}), 150);
+  });
   window.addEventListener('load', () => dash._avisar());
 </script>
 </body>
