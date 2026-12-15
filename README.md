@@ -2,6 +2,7 @@
 
 Brent frente a gasolina 95 en España con datos oficiales cerrados a noviembre de 2026: cuánto se traslada el crudo al surtidor, qué parte del precio son impuestos, el efecto de las ayudas fiscales de 2026 y si la gasolina sube más rápido de lo que baja.
 
+- [Página principal](https://marcgivi.github.io/brent-gasoline-spain/)
 - [Informe completo](informe.html)
 - [Resumen de una página](resumen.html)
 - [Dashboard interactivo](dashboard.html)
